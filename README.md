@@ -27,3 +27,4 @@ python3 -m http.server 8000
 - 내용은 `index.html`, 디자인은 `style.css`에서 수정합니다.
 - 섹션을 추가하면 `index.html`의 `<nav>`에도 링크를 추가합니다.
 - `main` 브랜치에 반영하면 GitHub Pages가 자동으로 배포합니다.
+- 링크 미리보기(`og:image` 등)는 로컬에서는 확인할 수 없습니다. 배포 후 메신저에 `https://rhksgy3814.github.io`를 붙여 넣어 확인하세요.
