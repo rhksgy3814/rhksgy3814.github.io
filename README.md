@@ -20,6 +20,7 @@ git clone https://github.com/rhksgy3814/rhksgy3814.github.io.git
 cd rhksgy3814.github.io
 python3 -m http.server 8000
 ```
+`404.html`은 로컬 서버에서 없는 주소로 접속해도 자동으로 뜨지 않습니다. `http://localhost:8000/404.html`로 직접 열어 확인하세요.
 
 ## 수정 방법
 
